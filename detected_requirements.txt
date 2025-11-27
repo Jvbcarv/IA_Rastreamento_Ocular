@@ -1,0 +1,22 @@
+argparse==1.1
+calibragem (local module)
+collections (version unknown)
+cv2==4.12.0
+dlib==20.0.0
+env (local module)
+gaze_tracking==0.0.1
+importlib (version unknown)
+importlib_metadata==8.0.0
+json==2.0.9
+math (local module)
+matplotlib==3.10.7
+numpy==2.2.6
+os (local module)
+pathlib (version unknown)
+pkg_resources (version unknown)
+pyautogui==0.9.54
+re==2.2.1
+sys (local module)
+time (local module)
+tkinter (version unknown)
+torch==2.9.0
